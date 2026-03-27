@@ -1,0 +1,8 @@
+name: Hello Shruti
+on: [push]
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello
+        run: echo "Hello Shruti, you are an SDET now. Take a deep breath!"
